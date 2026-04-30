@@ -1,2 +1,2 @@
 # CS-Classics
-The Beginning
+Using this repo to upload personal and quality of life codes.
